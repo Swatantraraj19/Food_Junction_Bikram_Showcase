@@ -41,7 +41,7 @@ const CartFooter = ({ cartTotal, cartItems, orderNotes, clearCart, toggleCart })
         className="w-full group relative bg-brand-dark hover:bg-brand-primary text-white py-4 px-8 rounded-2xl font-bold transition-all duration-500 transform active:scale-[0.98] shadow-2xl shadow-black/20 overflow-hidden"
       >
         <div className="relative z-10 flex items-center justify-between">
-          <span className="tracking-[0.15em] uppercase text-[12px] font-black">Confirm Order</span>
+          <span className="tracking-[0.15em] uppercase text-[12px] font-black">Confirm Your Order</span>
           <div className="flex items-center gap-3">
             <div className="w-1 h-1 rounded-full bg-white animate-pulse shadow-[0_0_8px_rgba(255,255,255,0.8)]"></div>
             <span className="text-xl font-sans font-black tabular-nums tracking-tighter">₹{cartTotal}</span>
