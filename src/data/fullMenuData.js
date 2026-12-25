@@ -18,7 +18,7 @@ export const fullMenuData = [
             { id: "sv11", name: "French Fries", prices: { full: "130" }, type: "veg" },
             { id: "sv12-d", name: "Soya Chilli Dry", prices: { half: "90", full: "160" }, type: "veg" },
             { id: "sv12-g", name: "Soya Chilli Gravy", prices: { half: "90", full: "160" }, type: "veg" },
-            { id: "snv9", name: "Veg Roll", prices: { full: "50" }, type: "veg" },
+            { id: "snv9", name: " Fresh Veg Roll", prices: { full: "50" }, type: "veg" },
             { id: "snv10", name: "Paneer Roll", prices: { full: "70" }, type: "veg" }
         ]
     },
@@ -29,10 +29,10 @@ export const fullMenuData = [
             { id: "snv1-g", name: "Chicken Chilli Gravy (Bone)", prices: { half: "130", full: "220" }, type: "non-veg" },
             { id: "snv2-d", name: "Chicken Chilli Dry (Boneless)", prices: { half: "130", full: "230" }, type: "non-veg" },
             { id: "snv2-g", name: "Chicken Chilli Gravy (Boneless)", prices: { half: "130", full: "230" }, type: "non-veg" },
-            { id: "snv3", name: "Chicken 65", prices: { full: "240" }, type: "non-veg" },
+            { id: "snv3", name: "Chicken 65 Hot", prices: { full: "240" }, type: "non-veg" },
             { id: "snv4", name: "Chicken Lollipop", prices: { full: "260" }, type: "non-veg", image: "/Chicken_Lolipop.jpg" },
             { id: "snv5", name: "Chicken Pakora", prices: { full: "190" }, type: "non-veg" },
-            { id: "snv6", name: "Chicken Tikka", prices: { full: "220" }, type: "non-veg" },
+            { id: "snv6", name: "Chicken Tikka Masala", prices: { full: "220" }, type: "non-veg" },
             { id: "snv7", name: "Egg Omelette", prices: { full: "40" }, type: "non-veg" },
             { id: "snv8", name: "Egg Roll Special", prices: { full: "60" }, type: "non-veg" },
             { id: "snv11", name: "Chicken Roll", prices: { full: "90" }, type: "non-veg" },
@@ -62,7 +62,7 @@ export const fullMenuData = [
             { id: "mcv17", name: "Mushroom Do Pyaza", prices: { full: "230" }, type: "veg" },
             { id: "mcv18", name: "Mushroom Handi", prices: { full: "230" }, type: "veg" },
             { id: "mcv19", name: "Mushroom Dehati", prices: { full: "260" }, type: "veg" },
-            { id: "mcv20", name: "Matar Mushroom", prices: { full: "240" }, type: "veg" }
+            { id: "mcv20", name: "Matar Mushroom Mix", prices: { full: "240" }, type: "veg" }
         ]
     },
     {
