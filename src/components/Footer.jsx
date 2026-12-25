@@ -62,7 +62,7 @@ const Footer = () => {
                                             </svg>
                                         ))}
                                     </div>
-                                    <span className="text-gray-500 text-[10px] font-medium">(45+)</span>
+                                    <span className="text-gray-500 text-[10px] font-medium">(55+)</span>
                                 </div>
                             </div>
                         </div>
